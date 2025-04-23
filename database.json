@@ -1,0 +1,124 @@
+{
+  "Todo": [
+    {
+      "id": "1",
+      "task": "Buy groceries",
+      "username": "John",
+      "date": "20250422",
+      "status": false,
+      "task_type": "personal"
+    },
+    {
+      "id": "2",
+      "task": "Project meeting at 4pm",
+      "username": "Sarah",
+      "date": "20250423",
+      "status": true,
+      "task_type": "office"
+    },
+    {
+      "id": "c578",
+      "task": "sakbiah",
+      "username": "cdslc",
+      "date": "10",
+      "status": true,
+      "task_type": "office"
+    },
+    {
+      "id": "fa50",
+      "task": "vdsds",
+      "username": "cdslc",
+      "date": "10",
+      "status": false,
+      "task_type": "office"
+    },
+    {
+      "id": "7ad6",
+      "task": "cdsihfsi",
+      "username": "fihsi",
+      "date": "123",
+      "status": true,
+      "task_type": "personal"
+    },
+    {
+      "id": "f274",
+      "task": "cds",
+      "username": "csd",
+      "date": "100",
+      "status": true,
+      "task_type": "office"
+    },
+    {
+      "id": "6f4e",
+      "task": "cdsvds",
+      "username": "vfsvs",
+      "date": "100",
+      "status": false,
+      "task_type": "office"
+    },
+    {
+      "id": "291c",
+      "task": "cdascsd",
+      "username": "vsdvs",
+      "date": "100",
+      "status": true,
+      "task_type": "office"
+    },
+    {
+      "id": "528d",
+      "task": "abcd",
+      "username": "ammar",
+      "date": "100",
+      "status": true,
+      "task_type": "friends"
+    },
+    {
+      "id": "8ebf",
+      "task": "csd",
+      "username": "ammar",
+      "date": "100",
+      "status": false,
+      "task_type": "office"
+    },
+    {
+      "id": "22c1",
+      "task": "100",
+      "username": "ammar",
+      "date": "100",
+      "status": false,
+      "task_type": "office"
+    },
+    {
+      "id": "4c5e",
+      "task": "dwsc",
+      "username": "cdsc ",
+      "date": "10",
+      "status": false,
+      "task_type": "office"
+    },
+    {
+      "id": "7307",
+      "task": "xyz",
+      "username": "xyz",
+      "date": "1",
+      "status": false,
+      "task_type": "office"
+    },
+    {
+      "id": "6f82",
+      "task": "1000",
+      "username": "100",
+      "date": "1000",
+      "status": false,
+      "task_type": "personal"
+    },
+    {
+      "id": "cfe3",
+      "task": "nishil",
+      "username": "nishil",
+      "date": "100",
+      "status": false,
+      "task_type": "friends"
+    }
+  ]
+}
